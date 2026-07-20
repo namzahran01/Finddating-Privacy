@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebijakan Privasi — FindDating Bot</title>
+<style>
+  :root {
+    --blue: #1E6FFF;
+    --blue-dark: #0B4FCC;
+    --blue-pale: #EAF2FF;
+    --ink: #101828;
+    --ink-soft: #475467;
+    --white: #FFFFFF;
+    --line: #DCE8FF;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--white);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
+    color: var(--white);
+    padding: 64px 24px 56px;
+    text-align: center;
+  }
+
+  header .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    margin: 0 0 12px;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header p {
+    margin: 0;
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .intro {
+    background: var(--blue-pale);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: -32px auto 40px;
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    position: relative;
+  }
+
+  nav.toc {
+    margin: 40px 0;
+    padding: 24px 28px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  nav.toc h2 {
+    margin: 0 0 14px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--blue-dark);
+  }
+
+  nav.toc ol {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    -webkit-columns: 2;
+    column-gap: 24px;
+  }
+
+  nav.toc li { margin-bottom: 8px; break-inside: avoid; }
+
+  nav.toc a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14.5px;
+  }
+
+  nav.toc a:hover { color: var(--blue); text-decoration: underline; }
+
+  main { padding-bottom: 40px; }
+
+  section.policy-section {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 20px;
+  }
+
+  section.policy-section:last-of-type { border-bottom: none; }
+
+  .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: var(--blue);
+    color: var(--white);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-right: 12px;
+    flex-shrink: 0;
+  }
+
+  h2 {
+    display: flex;
+    align-items: center;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 14px;
+    color: var(--ink);
+  }
+
+  section.policy-section p {
+    margin: 0 0 12px;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+  }
+
+  section.policy-section ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+  }
+
+  section.policy-section li { margin-bottom: 6px; }
+
+  section.policy-section strong { color: var(--ink); }
+
+  .contact-box {
+    background: var(--blue-pale);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 8px;
+  }
+
+  .contact-box a {
+    color: var(--blue-dark);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .contact-box a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px 48px;
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+
+  footer a { color: var(--blue-dark); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 560px) {
+    nav.toc ol { columns: 1; }
+    header { padding: 48px 20px 44px; }
+    .intro { margin-top: -24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="badge">FindDating Bot</span>
+  <h1>Kebijakan Privasi</h1>
+  <p>Terakhir diperbarui: 20 Juli 2026</p>
+</header>
+
+<div class="wrap">
+
+  <div class="intro">
+    Selamat datang di FindDating Bot ("Bot", "kami", atau "layanan"). Kami menghargai privasi setiap pengguna dan berkomitmen untuk melindungi data pribadi yang Anda berikan. Dengan menggunakan Bot ini, Anda menyetujui Kebijakan Privasi berikut.
+  </div>
+
+  <nav class="toc">
+    <h2>Daftar Isi</h2>
+    <ol>
+      <li><a href="#s1">Informasi yang Kami Kumpulkan</a></li>
+      <li><a href="#s2">Tujuan Penggunaan Data</a></li>
+      <li><a href="#s3">Monitoring dan Moderasi</a></li>
+      <li><a href="#s4">Data Pelanggaran</a></li>
+      <li><a href="#s5">Penyimpanan Data</a></li>
+      <li><a href="#s6">Penghapusan Data</a></li>
+      <li><a href="#s7">Pembagian Data</a></li>
+      <li><a href="#s8">Keamanan Data</a></li>
+      <li><a href="#s9">Perubahan Kebijakan</a></li>
+      <li><a href="#s10">Kontak</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <section class="policy-section" id="s1">
+      <h2><span class="num">1</span>Informasi yang Kami Kumpulkan</h2>
+      <p>Saat menggunakan FindDating Bot, kami dapat mengumpulkan informasi yang Anda berikan, antara lain:</p>
+      <ul>
+        <li>ID Telegram</li>
+        <li>Username Telegram</li>
+        <li>Nama lengkap</li>
+        <li>Umur</li>
+        <li>Hobi</li>
+        <li>Gender</li>
+        <li>Lokasi</li>
+        <li>Foto profil atau foto yang Anda unggah untuk profil</li>
+      </ul>
+      <p>Kami hanya mengumpulkan data yang diperlukan untuk menyediakan layanan FindDating Bot.</p>
+    </section>
+
+    <section class="policy-section" id="s2">
+      <h2><span class="num">2</span>Tujuan Penggunaan Data</h2>
+      <p>Data yang dikumpulkan digunakan untuk:</p>
+      <ul>
+        <li>Membuat dan menampilkan profil pengguna.</li>
+        <li>Membantu pengguna menemukan teman atau pasangan sesuai preferensi.</li>
+        <li>Menjalankan fitur-fitur Bot.</li>
+        <li>Meningkatkan kualitas layanan.</li>
+        <li>Menjaga keamanan, kenyamanan, dan lingkungan yang positif bagi seluruh pengguna.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="s3">
+      <h2><span class="num">3</span>Monitoring dan Moderasi</h2>
+      <p>Untuk menjaga komunitas tetap aman dan positif, FindDating Bot dapat melakukan monitoring terhadap pesan dan media yang dikirim melalui layanan kami.</p>
+      <p>Monitoring ini bertujuan untuk:</p>
+      <ul>
+        <li>Mendeteksi spam.</li>
+        <li>Mencegah pelecehan, penipuan, dan penyalahgunaan layanan.</li>
+        <li>Menegakkan aturan komunitas.</li>
+        <li>Menindak konten yang melanggar ketentuan penggunaan.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="s4">
+      <h2><span class="num">4</span>Data Pelanggaran</h2>
+      <p>Apabila seorang pengguna melanggar aturan layanan, kami dapat menyimpan:</p>
+      <ul>
+        <li>ID Telegram pengguna.</li>
+        <li>Bukti pelanggaran, termasuk pesan, media, atau informasi lain yang berkaitan dengan pelanggaran.</li>
+      </ul>
+      <p>Data tersebut digunakan untuk keperluan moderasi, investigasi, penegakan aturan, dan mencegah pelanggaran berulang.</p>
+    </section>
+
+    <section class="policy-section" id="s5">
+      <h2><span class="num">5</span>Penyimpanan Data</h2>
+      <p>Data disimpan selama akun masih aktif atau selama diperlukan untuk menjalankan layanan dan menjaga keamanan sistem.</p>
+      <p>Data pelanggaran dapat disimpan lebih lama apabila diperlukan untuk kepentingan moderasi atau penegakan aturan.</p>
+    </section>
+
+    <section class="policy-section" id="s6">
+      <h2><span class="num">6</span>Penghapusan Data</h2>
+      <p>Anda dapat menghapus data profil kapan saja melalui:</p>
+      <ul>
+        <li>Perintah <strong>/delprofile</strong>, atau</li>
+        <li>Tombol <strong>Hapus Akun</strong> pada menu <strong>/profile</strong>.</li>
+      </ul>
+      <p>Setelah proses penghapusan selesai, data profil Anda akan dihapus dari sistem. Namun, apabila akun Anda pernah dikenai tindakan moderasi karena melanggar aturan, data pelanggaran tertentu (seperti ID Telegram dan bukti pelanggaran) dapat tetap disimpan untuk kepentingan keamanan dan penegakan aturan.</p>
+    </section>
+
+    <section class="policy-section" id="s7">
+      <h2><span class="num">7</span>Pembagian Data</h2>
+      <p>Kami tidak menjual maupun memperdagangkan data pribadi pengguna kepada pihak ketiga.</p>
+      <p>Informasi profil yang Anda pilih untuk ditampilkan akan dapat dilihat oleh pengguna lain sesuai dengan fungsi FindDating Bot.</p>
+    </section>
+
+    <section class="policy-section" id="s8">
+      <h2><span class="num">8</span>Keamanan Data</h2>
+      <p>Kami berupaya menerapkan langkah-langkah yang wajar untuk melindungi data pengguna dari akses, perubahan, atau pengungkapan yang tidak sah. Meskipun demikian, tidak ada sistem yang dapat menjamin keamanan secara mutlak.</p>
+    </section>
+
+    <section class="policy-section" id="s9">
+      <h2><span class="num">9</span>Perubahan Kebijakan</h2>
+      <p>Kami dapat mengubah Kebijakan Privasi ini sewaktu-waktu. Versi terbaru akan dipublikasikan pada halaman ini dan berlaku sejak tanggal pembaruan.</p>
+    </section>
+
+    <section class="policy-section" id="s10">
+      <h2><span class="num">10</span>Kontak</h2>
+      <p>Apabila Anda memiliki pertanyaan mengenai Kebijakan Privasi ini atau ingin menghubungi pengembang, silakan menghubungi:</p>
+      <div class="contact-box">
+        Developer Telegram: <a href="https://t.me/NamJahran" target="_blank" rel="noopener">@NamJahran</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Dengan menggunakan FindDating Bot, Anda menyatakan telah membaca, memahami, dan menyetujui Kebijakan Privasi ini.
+  </footer>
+
+</div>
+
+</body>
+</html>
